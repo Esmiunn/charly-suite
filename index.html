@@ -48,8 +48,9 @@
   .top nav a { color: var(--mut); text-decoration: none; margin-left: 20px; font-size: 15px; }
   .top nav a:hover { color: var(--tinta); }
   .hero { position: relative; z-index: 1; padding-top: 70px; padding-bottom: 90px; text-align: center; }
-  .hero .badges { display: flex; justify-content: center; gap: 14px; margin-bottom: 28px; }
+  .hero .badges { display: flex; justify-content: center; align-items: center; gap: 18px; margin-bottom: 28px; }
   .hero .badges img { width: 96px; height: 96px; filter: drop-shadow(0 8px 24px rgba(0,0,0,.5)); }
+  .hero .badges img.centro { width: 132px; height: 132px; }
   .hero h1 { font-size: clamp(38px, 7vw, 68px); line-height: 1.05; }
   .hero h1 span { color: var(--rojo); }
   .hero p { color: var(--mut); font-size: 19px; max-width: 620px; margin: 18px auto 30px; }
@@ -99,7 +100,8 @@
   @media (max-width: 560px) {
     .top nav { display: none; }
     .hero { padding-top: 40px; padding-bottom: 60px; }
-    .hero .badges img { width: 74px; height: 74px; }
+    .hero .badges img { width: 70px; height: 70px; }
+    .hero .badges img.centro { width: 96px; height: 96px; }
   }
 </style>
 </head>
@@ -112,8 +114,9 @@
   </div>
   <div class="wrap hero">
     <div class="badges">
-      <img src="img/stage-maker.svg" alt="Charly Stage Maker">
       <img src="img/layher-maker.svg" alt="Charly Layher Maker">
+      <img class="centro" src="img/stage-maker.svg" alt="Charly Stage Maker">
+      <img src="img/horas-maker.svg" alt="Charly Horas Maker">
     </div>
     <h1>Herramientas para el<br><span>jefe técnico</span></h1>
     <p>Escenarios, andamios Layher y planos listos en minutos. Hechas por gente de la técnica, para la técnica.</p>
@@ -165,10 +168,10 @@
 
       <article class="app prox">
         <div class="cab">
-          <div class="vacio">?</div>
-          <div><h3>La tercera</h3><div class="estado">En camino</div></div>
+          <img src="img/horas-maker.svg" alt="">
+          <div><h3>Horas Maker</h3><div class="estado">En camino</div></div>
         </div>
-        <p>Una herramienta más para la suite. Muy pronto.</p>
+        <p>Las horas del equipo técnico y sus cuentas, sin planillas sueltas.</p>
         <div class="descargas"><span class="btn sec" style="cursor:default">Muy pronto</span></div>
       </article>
 
