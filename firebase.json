@@ -2,10 +2,36 @@
   "hosting": {
     "site": "charlysuite",
     "public": ".",
-    "ignore": ["firebase.json", ".firebaserc", "README.md", "**/.*"],
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "README.md",
+      ".gitignore",
+      ".git",
+      ".git/**",
+      ".firebase",
+      ".firebase/**",
+      "**/.*"
+    ],
     "headers": [
-      { "source": "**/*.html", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] },
-      { "source": "/", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
+      {
+        "source": "**/*.html",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
     ]
   }
 }
